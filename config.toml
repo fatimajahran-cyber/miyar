@@ -1,0 +1,10 @@
+[server]
+maxUploadSize = 10
+enableXsrfProtection = true
+
+[theme]
+primaryColor = "#138a8a"
+backgroundColor = "#f5f8fa"
+secondaryBackgroundColor = "#eaf1f5"
+textColor = "#102a43"
+font = "sans serif"
